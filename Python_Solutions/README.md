@@ -9724,3 +9724,49 @@ Input: minimum_number([50, 39, 49, 6, 17, 28]) => Output: 2
 #
 
 <br />
+
+# Challenge 210 Duplicate Arguments
+
+My solution -> *[210_duplicate_arguments](210_duplicate_arguments.py)*
+
+## **_Task condition:_**
+
+Complete the solution so that it returns `True` if it contains any duplicate argument values, and `False` otherwise. Any number of arguments may be passed into the function.
+
+The arguments passed in will only be strings or numbers.
+
+```
+solution(1, 2, 3)             -->  False
+solution(1, 2, 3, 2)          -->  True
+solution("1", "2", "3", "2")  -->  True
+```
+
+### **_Examples_**
+
+```
+Input: solution(1, 2, 3, 1, 2) => Output: True
+
+Input: solution() => Output: False
+
+Input: solution(1, 1) => Output: True
+
+Input: solution(1, 0) => Output: False
+
+Input: solution("a", "b") => Output: False
+
+Input: solution("a", "b", "a") => Output: True
+
+Input: solution(1, 2, 42, 3, 4, 5, 42) => Output: True
+
+Input: solution("a", "b", "c", "d") => Output: False
+
+Input: solution("a", "b", "c", "d") => Output: False
+
+Input: solution("a", "b", "c", "c") => Output: True
+
+Input: solution("a", "b", "c", "d", "e", "f", "f", "b") => Output: True
+```
+
+#
+
+<br />
