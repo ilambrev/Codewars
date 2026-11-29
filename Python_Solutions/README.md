@@ -9804,3 +9804,51 @@ Input: amount_of_pages(660) => Output: 256
 #
 
 <br />
+
+# Challenge 212 first character that repeats
+
+My solution -> *[212_first_character_that_repeats](212_first_character_that_repeats.py)*
+
+## **_Task condition:_**
+
+Find the first character that repeats in a string and return that character. If there is no such character, return `None`. Your function should be case-sensitive (`a` is not equivalent to `A`).
+
+!!! This is not the same as finding the character that repeats first. !!! For example:
+
+In `"translator"` you should return `"t"`, not `"a"`.
+
+```
+v      v  
+translator
+  ^   ^
+```
+
+While second `"a"` appears before second `"t"`, the first `"t"` is before the first `"a"`.
+
+```
+"tweet" => "t"
+"like" => None
+"translator" => "t"
+```
+
+### **_Examples_**
+
+```
+Input: first_dup("tweet") => Output: "t"
+
+Input: first_dup("Ode to Joy") => Output: " "
+
+Input: first_dup("ode to joy") => Output: "o"
+
+Input: first_dup("bar") => Output: None
+
+Input: first_dup("123123") => Output: "1"
+
+Input: first_dup("!@#$!@#$") => Output: "!"
+
+Input: first_dup("1a2b3a3c") => Output: "a"
+```
+
+#
+
+<br />
