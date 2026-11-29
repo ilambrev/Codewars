@@ -9770,3 +9770,37 @@ Input: solution("a", "b", "c", "d", "e", "f", "f", "b") => Output: True
 #
 
 <br />
+
+# Challenge 211 How many pages in a book?
+
+My solution -> *[211_how_many_pages_in_a_book](211_how_many_pages_in_a_book.py)*
+
+## **_Task condition:_**
+
+Every book has `n` pages with page numbers `1` to `n`. The summary is made by adding up the number of digits of all page numbers.
+
+**Task**: Given the summary, find the number of pages n the book has.
+
+If the input is `summary = 25`, then the output must be `n = 17`: The numbers `1` to `17` have `25` digits in total: `1234567891011121314151617`.
+
+Be aware that you'll get enormous books having up to `100.000` pages.
+
+All inputs will be valid.
+
+### **_Examples_**
+
+```
+Input: amount_of_pages(5) => Output: 5
+
+Input: amount_of_pages(25) => Output: 17
+
+Input: amount_of_pages(1095) => Output: 401
+
+Input: amount_of_pages(185) => Output: 97
+
+Input: amount_of_pages(660) => Output: 256
+```
+
+#
+
+<br />
