@@ -9898,3 +9898,48 @@ Input: sum_arrays([], [1, 2]) => Output: [1, 2]
 #
 
 <br />
+
+# Challenge 214 Arrays Similar
+
+My solution -> *[214_arrays_similar](214_arrays_similar.py)*
+
+## **_Task condition:_**
+
+Write a function that determines whether the passed in sequences are similar. Similar means they contain the same elements, and the same number of occurrences of elements.
+
+```
+arr1 = [1, 2, 2, 3, 4]
+arr2 = [2, 1, 2, 4, 3]
+arr3 = [1, 2, 3, 4]
+arr4 = [1, 2, 3, "4"]
+```
+
+```
+arrays_similar(arr1, arr2) # Should equal True
+arrays_similar(arr2, arr3) # Should equal False
+arrays_similar(arr3, arr4) # Should equal False
+```
+
+### **_Examples_**
+
+```
+Input: arrays_similar([1, 2, 2, 3, 4], [2, 1, 2, 4, 3]) => Output: True
+
+Input: arrays_similar([2, 1, 2, 4, 3], [1, 2, 2, 3, 4]) => Output: True
+
+Input: arrays_similar(["1", 1], [1, "1"]) => Output: True
+
+Input: arrays_similar([2, 1, 2, 4, 3], [1, 1, 2]) => Output: False
+
+Input: arrays_similar([1, 1, 2], [4, 3, 2, 1, 1]) => Output: False
+
+Input: arrays_similar([1, 2, 2, 3], [3, 3, 2, 1]) => Output: False
+
+Input: arrays_similar([1, 2], ["1", 2]) => Output: False
+
+Input: arrays_similar(["1", 1], [1, 1]) => Output: False
+```
+
+#
+
+<br />
