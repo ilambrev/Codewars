@@ -10094,7 +10094,7 @@ Input: what_is_the_time("12:00") => Output: "12:00"
 
 <br />
 
-# Challenge 217 Emotional Sort (︶︿︶)
+# Challenge 217 Emotional Sort ( ︶︿︶ )
 
 My solution -> *[217_emotional_sort](217_emotional_sort.py)*
 
@@ -10156,6 +10156,36 @@ Input: sort_emotions([], True) => Output: []
 
 - The array could be empty, in that case return the same empty array `¯\_( ツ )_/¯`.
 - All emotions will be valid.
+
+#
+
+<br />
+
+# Challenge 218 Find the unique number
+
+My solution -> *[218_find_the_unique_number](218_find_the_unique_number.py)*
+
+## **_Task condition:_**
+
+Complete the function which returns the only unique number from an array.
+
+All numbers in the unsorted array are present twice, except the one you have to find. The numbers are always valid integer values between `1` and `2147483647`, so no need for type and error checking. The array contains at least one number and may contain millions of numbers. So make sure your solution is optimized for speed.
+
+```
+[1, 8, 4, 4, 6, 1, 8]  -->  6
+```
+
+### **_Examples_**
+
+```
+Input: find_unique([1, 8, 4, 4, 6, 1, 8]) => Output: 6
+
+Input: find_unique([517540064, 517540064, 2110375128]) => Output: 2110375128
+
+Input: find_unique([1268909776, 1479009547, 1268909776, 1479009547, 8752444]) => Output: 8752444
+
+Input: find_unique(list(range(1, 1_000_000))*2 + [1234567]) => Output: 1234567
+```
 
 #
 
