@@ -10002,3 +10002,94 @@ Input: more_zeros("Forgiveness is the fragrance that the violet sheds on the hea
 #
 
 <br />
+
+# Challenge 216 Clock in Mirror
+
+My solution -> *[216_clock_in_mirror](216_clock_in_mirror.py)*
+
+## **_Task condition:_**
+
+Peter can see a clock in the mirror from the place he sits in the office. When he saw the clock shows `12:22`.
+
+```
+              ·············
+          ·····    12     ·····
+        ···11               1 ···
+      ··                         ··
+    ···                           ···
+   ··10               ●           2 ··
+   ·                 ●                ·
+  ··                 ●               ··
+  ·                 ●                 ·
+  · 9               ◉•              3 ·
+  ·                   ••              ·
+  ··                    ••           ··
+   ·                      •••        ·
+   ·· 8                      ••   4 ··
+    ···                        •  ··
+      ··                         ··
+        ··· 7               5 ···
+          ·····     6     ·····
+              ·············
+```
+
+He knows that the time is `11:38`.
+
+```
+              ·············
+          ·····    12     ·····
+        ···11               1 ···
+      ··                         ··
+    ···                           ···
+   ··10            ●              2 ··
+   ·               ●                 ·
+  ··                ●                ··
+  ·                 ●                 ·
+  · 9               •◉              3 ·
+  ·              •••                  ·
+  ··           ••                    ··
+   ·        •••                      ·
+   ·· 8   •••                     4 ··
+    ···                           ··
+      ··                         ··
+        ··· 7               5 ···
+          ·····     6     ·····
+              ·············
+```
+
+In the same manner:
+
+- `05:25 --> 06:35`
+- `01:50 --> 10:10`
+- `11:58 --> 12:02`
+- `12:01 --> 11:59`
+
+Please complete the function `what_is_the_time(time_in_mirror)`, where `time_in_mirror` is the mirrored time (what Peter sees) as string.
+
+Return the `real` time as a string.
+
+Consider hours to be between `1 <= hour < 13`.
+
+So there is no `00:20`, instead it is `12:20`.
+
+There is no `13:20`, instead it is `01:20`.
+
+### **_Examples_**
+
+```
+Input: what_is_the_time("06:35") => Output: "05:25"
+
+Input: what_is_the_time("11:59") => Output: "12:01"
+
+Input: what_is_the_time("12:02") => Output: "11:58"
+
+Input: what_is_the_time("04:00") => Output: "08:00"
+
+Input: what_is_the_time("06:00") => Output: "06:00"
+
+Input: what_is_the_time("12:00") => Output: "12:00"
+```
+
+#
+
+<br />
