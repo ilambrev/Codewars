@@ -10093,3 +10093,70 @@ Input: what_is_the_time("12:00") => Output: "12:00"
 #
 
 <br />
+
+# Challenge 217 Emotional Sort (︶︿︶)
+
+My solution -> *[217_emotional_sort](217_emotional_sort.py)*
+
+## **_Task condition:_**
+
+You'll have to create a function that will return an array of `emotions` sorted. It has two parameters, the first parameter called will expect an `array` of emotions where an emotion will be one of the following:
+
+- `:D` -> Super Happy
+- `:)` -> Happy
+- `:|` -> Normal
+- `:(` -> Sad
+- `T_T` -> Super Sad
+
+Example of the array: `["T_T", ":D", ":|", ":)", ":("]`.
+
+And the second parameter will expect a `boolean`. If this parameter is `True` then the order of the emotions will be descending (from `Super Happy` to `Super Sad`) if it's `False` then it will be ascending (from `Super Sad` to `Super Happy`).
+
+Example if order is `True` with the above array: `[":D", ":)", ":|", ":(", "T_T"]`.
+
+- Super Happy -> Happy -> Normal -> Sad -> Super Sad
+
+If order is `False`: `["T_T", ":(", ":|", ":)", ":D"]`.
+
+- Super Sad -> Sad -> Normal -> Happy -> Super Happy
+
+```
+array: [":D", ":|", ":)", ":(", ":D"]
+order: true 
+should return [":D", ":D", ":)", ":|", ":("]
+
+array: [":D", ":|", ":)", ":(", ":D"]
+order: false
+should return [":(", ":|", ":)", ":D", ":D"]
+```
+
+More in test cases!
+
+### **_Examples_**
+
+```
+Input: sort_emotions([":D", "T_T", ":D", ":("], True) => Output: [":D", ":D", ":(", "T_T"]
+
+Input: sort_emotions(["T_T", ":D", ":(", ":("], True) => Output: [":D", ":(", ":(", "T_T"]
+
+Input: sort_emotions([":)", "T_T", ":)", ":D", ":D"], True) => Output: [":D", ":D", ":)", ":)", "T_T"]
+
+Input: sort_emotions([":D", "T_T", ":D", ":("], False) => Output: ["T_T", ":(", ":D", ":D"]
+
+Input: sort_emotions(["T_T", ":D", ":(", ":("], False) => Output: ["T_T", ":(", ":(", ":D"]
+
+Input: sort_emotions([":)", "T_T", ":)", ":D", ":D"], False) => Output: ["T_T", ":)", ":)", ":D", ":D"]
+
+Input: sort_emotions([], False) => Output: []
+
+Input: sort_emotions([], True) => Output: []
+```
+
+**_NOTES:_**
+
+- The array could be empty, in that case return the same empty array `¯\_( ツ )_/¯`.
+- All emotions will be valid.
+
+#
+
+<br />
