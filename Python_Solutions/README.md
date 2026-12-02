@@ -10248,3 +10248,45 @@ Input: divisible_count(6, 11, 2) => Output: 3
 #
 
 <br />
+
+# Challenge 221 Even Fibonacci Sum
+
+My solution -> *[221_even_fibonacci_sum](221_even_fibonacci_sum.py)*
+
+## **_Task condition:_**
+
+Give the summation of all even numbers in a `Fibonacci sequence` up to, but not including, the number passed to your function. Or, in other words, sum all the even `Fibonacci numbers` that are lower than the given number `n` (`n` is not the nth element of `Fibonacci sequence`) without including `n`.
+
+The `Fibonacci sequence` is a series of numbers where the next value is the addition of the previous two values. The series starts with `0` and `1`:
+
+`0 1 1 2 3 5 8 13 21...`
+
+```
+0 --> 0
+33 --> 10
+25997544 --> 19544084
+```
+
+### **_Examples_**
+
+```
+Input: even_fib(1) => Output: 0
+
+Input: even_fib(2) => Output: 0
+
+Input: even_fib(3) => Output: 2
+
+Input: even_fib(5) => Output: 2
+
+Input: even_fib(8) => Output: 2
+
+Input: even_fib(10) => Output: 10
+
+Input: even_fib(33) => Output: 10
+
+Input: even_fib(25997544) => Output: 19544084
+```
+
+#
+
+<br />
