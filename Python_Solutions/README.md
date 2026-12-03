@@ -10346,3 +10346,49 @@ Input: get_winner(("A", "A", "B", "B", "C")) => Output: None
 #
 
 <br />
+
+# Challenge 223 Ranking System
+
+My solution -> *[223_ranking_system](223_ranking_system.py)*
+
+## **_Task condition:_**
+
+You are given an array of unique numbers. The numbers represent points. The higher the number the higher the points.
+
+In the array `[1, 3, 2]`, `3` is the highest point value so it gets `1st` place. `2` is the second highest so it gets `second` place. `1` is the `3rd` highest so it gets `3rd` place.
+
+Your task is to return an array giving each number its rank in the array.
+
+```
+                                Input 	-->  Output
+                            [1, 3, 2] 	-->  [3, 1, 2]
+                      [1, 2, 3, 4, 5] 	-->  [5, 4, 3, 2, 1]
+                      [3, 4, 1, 2, 5] 	-->  [3, 2, 5, 4, 1]
+                 [10, 20, 40, 50, 30] 	-->  [5, 4, 2, 1, 3]
+                              [1, 10] 	-->  [2, 1]
+[22, 33, 18, 9, 110, 4, 1, 88, 6, 50] 	-->  [5, 4, 6, 7, 1, 9, 10, 2, 8, 3]
+```
+
+### **_Examples_**
+
+```
+Input: rankings([1, 3, 2]) => Output: [3, 1, 2]
+
+Input: rankings([1, 2, 3, 4, 5]) => Output: [5, 4, 3, 2, 1]
+
+Input: rankings([3, 4, 1, 2, 5]) => Output: [3, 2, 5, 4, 1]
+
+Input: rankings([10, 20, 40, 50, 30]) => Output: [5, 4, 2, 1, 3]
+
+Input: rankings([1, 10]) => Output: [2, 1]
+
+Input: rankings([22, 33, 18, 9, 110, 4, 1, 88, 6, 50]) => Output: [5, 4, 6, 7, 1, 9, 10, 2, 8, 3]
+```
+
+**_NOTES:_**
+
+- Please keep in mind the list of votes can be large (`n <= 1 200 000`). The given list is immutable, i.e. you cannot modify the list (otherwise this could lead to vote rigging).
+
+#
+
+<br />
