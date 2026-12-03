@@ -10385,9 +10385,27 @@ Input: rankings([1, 10]) => Output: [2, 1]
 Input: rankings([22, 33, 18, 9, 110, 4, 1, 88, 6, 50]) => Output: [5, 4, 6, 7, 1, 9, 10, 2, 8, 3]
 ```
 
-**_NOTES:_**
+#
 
-- Please keep in mind the list of votes can be large (`n <= 1 200 000`). The given list is immutable, i.e. you cannot modify the list (otherwise this could lead to vote rigging).
+<br />
+
+# Challenge 224 Get n first prime numbers
+
+My solution -> *[224_get_n_first_prime_numbers](224_get_n_first_prime_numbers.py)*
+
+## **_Task condition:_**
+
+Write a function that returns a list of n first prime numbers.
+
+### **_Examples_**
+
+```
+Input: get_primes(1) => Output: [2]
+
+Input: get_primes(2) => Output: [2, 3]
+
+Input: get_primes(3) => Output: [2, 3, 5]
+```
 
 #
 
