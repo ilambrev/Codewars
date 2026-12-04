@@ -10456,3 +10456,43 @@ Input: most_frequent_days(2000) => Output: ["Saturday", "Sunday"]
 #
 
 <br />
+
+# Challenge 226 Numericals of a String
+
+My solution -> *[226_numericals_of_a_string](226_numericals_of_a_string.py)*
+
+## **_Task condition:_**
+
+You are given an input string.
+
+For each symbol in the string if it's the first character occurrence, replace it with a `'1'`, else replace it with the amount of times you've already seen it.
+
+```
+input   =  "Hello, World!"
+result  =  "1112111121311"
+
+input   =  "aaaaaaaaaaaa"
+result  =  "123456789101112"
+```
+
+There might be some non-ascii characters in the string.
+
+Take note of performance.
+
+### **_Examples_**
+
+```
+Input: numericals("Hello, World!") => Output: "1112111121311"
+
+Input: numericals("Hello, World! It's me, JomoPipi!") => Output: "11121111213112111131224132411122"
+
+Input: numericals("hello hello") => Output: "11121122342"
+
+Input: numericals("Hello") => Output: "11121"
+
+Input: numericals("aaaaaaaaaaaa") => Output: "123456789101112"
+```
+
+#
+
+<br />
