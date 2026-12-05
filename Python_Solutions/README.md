@@ -10539,3 +10539,44 @@ Input: most_money([geoff]) => Output: "Geoff"
 #
 
 <br />
+
+# Challenge 228 All Star Code Challenge #15 - Text Scrolling Machine
+
+My solution -> *[228_all_star_code_challenge_15_text_scrolling_machine](228_all_star_code_challenge_15_text_scrolling_machine.py)*
+
+## **_Task condition:_**
+
+Your family runs a shop and have just brought a *[Scrolling Text Machine](http://3.imimg.com/data3/RP/IP/MY-2369478/l-e-d-multicolour-text-board-250x250.jpg)* to help get some more business.
+
+The scroller works by replacing the current text string with a similar text string, but with the first letter shifted to the end; this simulates movement.
+
+Your father is far too busy with the business to worry about such details, so, naturally, he's making you come up with the text strings.
+
+Create a function that accepts a string argument and returns an array of strings with each letter from the input string being rotated to the end.
+
+```
+"Hello" --> ["elloH", "lloHe", "loHel", "oHell", "Hello"]
+```
+
+### **_Examples_**
+
+```
+Input: rotate("Hello") => Output: ["elloH", "lloHe", "loHel", "oHell", "Hello"]
+
+Input: rotate(" ") => Output: [" "]
+
+Input: rotate("") => Output: []
+
+Input: rotate("123") => Output: ["231", "312", "123"]
+```
+
+**_NOTES:_**
+
+- The original string should be included in the output array.
+- The order matters. Each element of the output array should be the rotated version of the previous element.
+- The output array SHOULD be the same length as the input string.
+- The function should return an empty array with an empty string ('') as input.
+
+#
+
+<br />
