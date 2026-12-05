@@ -10580,3 +10580,35 @@ Input: rotate("123") => Output: ["231", "312", "123"]
 #
 
 <br />
+
+# Challenge 229 Simple Fun #79: Delete a Digit
+
+My solution -> *[229_simple_fun_79_delete_a_digit](229_simple_fun_79_delete_a_digit.py)*
+
+## **_Task condition:_**
+
+Given an integer `n`, find the maximal number you can obtain by deleting exactly one digit of the given number.
+
+For `n = 152`, the output should be `52`;
+
+For `n = 1001`, the output should be `101`.
+
+**Input/Output**
+
+- `[input]` integer `n`
+- Constraints: `10 ≤ n ≤ 1000000`.
+- `[output]` an integer
+
+### **_Examples_**
+
+```
+Input: delete_digit(152) => Output: 52
+
+Input: delete_digit(1001) => Output: 101
+
+Input: delete_digit(10) => Output: 1
+```
+
+#
+
+<br />
