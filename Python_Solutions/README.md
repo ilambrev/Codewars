@@ -10612,3 +10612,46 @@ Input: delete_digit(10) => Output: 1
 #
 
 <br />
+
+# Challenge 230 Round by 0.5 steps
+
+My solution -> *[230_round_by_0_5_steps](230_round_by_0_5_steps.py)*
+
+## **_Task condition:_**
+
+Round any given number to the closest 0.5 step
+
+I.E.
+
+```
+solution(4.2) = 4
+solution(4.3) = 4.5
+solution(4.6) = 4.5
+solution(4.8) = 5
+```
+
+Round up if number is as close to previous and next 0.5 steps.
+
+```
+solution(4.75) == 5
+```
+
+### **_Examples_**
+
+```
+Input: solution(4.2) => Output: 4
+
+Input: solution(4.25) => Output: 4.5
+
+Input: solution(4.4) => Output: 4.5
+
+Input: solution(4.6) => Output: 4.5
+
+Input: solution(4.75) => Output: 5
+
+Input: solution(4.8) => Output: 5
+```
+
+#
+
+<br />
