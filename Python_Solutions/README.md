@@ -10786,3 +10786,87 @@ Input: name_in_str("ppipip", "Pippi") => Output: False
 #
 
 <br />
+
+# Challenge 233 Split and then add both sides of an array together.
+
+My solution -> *[233_split_and_then_add_both_sides_of_an_array_together](233_split_and_then_add_both_sides_of_an_array_together.py)*
+
+## **_Task condition:_**
+
+You will receive an array as parameter that contains `1 or more` integers and a number `n`.
+
+Here is a little visualization of the process:
+
+- **Step 1**: Split the array in two:
+
+```
+[1, 2, 5, 7, 2, 3, 5, 7, 8]
+      /            \
+[1, 2, 5, 7]    [2, 3, 5, 7, 8]
+```
+
+- **Step 2**: Put the arrays on top of each other:
+
+```
+   [1, 2, 5, 7]
+[2, 3, 5, 7, 8]
+```
+
+- **Step 3**: Add them together:
+
+```
+[2, 4, 7, 12, 15]
+```
+
+Repeat the above steps `n` times or until there is only one number left, and then return the array.
+
+```
+Input: arr=[4, 2, 5, 3, 2, 5, 7], n=2
+
+
+Round 1
+-------
+step 1: [4, 2, 5]  [3, 2, 5, 7]
+
+step 2:    [4, 2, 5]
+        [3, 2, 5, 7]
+
+step 3: [3, 6, 7, 12]
+
+
+Round 2
+-------
+step 1: [3, 6]  [7, 12]
+
+step 2:  [3,  6]
+         [7, 12]
+
+step 3: [10, 18]
+
+
+Result: [10, 18]
+```
+
+### **_Examples_**
+
+```
+Input: split_and_add([1, 2, 3, 4, 5], 2) => Output: [5, 10]
+
+Input: split_and_add([1, 2, 3, 4, 5], 3) => Output: [15]
+
+Input: split_and_add([15], 3) => Output: [15]
+
+Input: split_and_add([32, 45, 43, 23, 54, 23, 54, 34], 2) => Output: [183, 125]
+
+Input: split_and_add([32, 45, 43, 23, 54, 23, 54, 34], 0) => Output: [32 ,45, 43, 23, 54, 23, 54, 34]
+
+Input: split_and_add([3, 234, 25, 345, 45, 34, 234, 235, 345], 3) => Output: [305, 1195]
+
+Input: split_and_add([3, 234, 25, 345, 45, 34, 234, 235, 345, 34, 534, 45, 645, 645, 645, 4656, 45, 3], 4) => Output: [1040, 7712]
+
+Input: split_and_add([23, 345, 345, 345, 34536, 567, 568, 6, 34536, 54, 7546, 456], 20) => Output: [79327]
+```
+
+#
+
+<br />
