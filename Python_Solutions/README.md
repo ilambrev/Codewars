@@ -10963,3 +10963,35 @@ Input: total([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]) => Output: 47
 #
 
 <br />
+
+# Challenge 236 The latest clock
+
+My solution -> *[236_the_latest_clock](236_the_latest_clock.py)*
+
+## **_Task condition:_**
+
+Write a function which receives `4` digits and returns the latest time of day that can be built with those digits.
+
+The time should be in `HH:MM` format.
+
+```
+digits: 1, 9, 8, 3 => result: "19:38"
+digits: 9, 1, 2, 5 => result: "21:59" (19:25 is also a valid time, but 21:59 is later)
+```
+
+### **_Examples_**
+
+```
+Input: latest_clock(1, 9, 8, 3) => Output: "19:38"
+
+Input: latest_clock(9, 1, 2, 5) => Output: "21:59"
+```
+
+**_NOTES:_**
+
+- Result should be a valid `24-hour` time, between `00:00` and `23:59`.
+- Only inputs which have valid answers are tested.
+
+#
+
+<br />
