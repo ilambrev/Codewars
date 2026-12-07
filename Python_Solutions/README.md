@@ -10870,3 +10870,64 @@ Input: split_and_add([23, 345, 345, 345, 34536, 567, 568, 6, 34536, 54, 7546, 45
 #
 
 <br />
+
+# Challenge 234 Braking well
+
+My solution -> *[234_braking_well](234_braking_well.py)*
+
+## **_Task condition:_**
+
+Braking distance `d1` is the distance a vehicle will go from the point when it brakes to when it comes to a complete stop. It depends on the original speed `v` and on the coefficient of friction `mu` between the tires and the road surface.
+
+The `braking distance` is one of two principal components of the `total stopping distance`. The other component is the `reaction distance`, which is the `product` of the `speed` and the `perception-reaction time` of the driver.
+
+The kinetic energy `E` is `0.5*m*v**2`, the work `W` given by braking is `mu*m*g*d1`. Equalling `E` and `W` gives the braking distance: `d1 = v*v / (2*mu*g)` where `g` is the gravity of Earth and `m` the vehicle's mass.
+
+We have `v` in `km per hour`, `g` as `9.81 m/s/s` and in the following we suppose that the `reaction time` is constant and equal to `1 s`. The coefficient `mu` is dimensionless.
+
+Tasks:
+
+- The first one is to calculate the `total stopping distance` in `meters` given `v`, `mu` (and the reaction time `t = 1`).
+
+`dist(v, mu) -> d = total stopping distance`
+
+- The second task is to calculate `v` in `km per hour` knowing `d` in `meters` and `mu` with the supposition that the reaction time is still `t = 1`.
+
+`speed(d, mu) -> v such that dist(v, mu) = d`
+
+```
+dist(100, 0.7) -> 83.9598760937531
+
+speed(83.9598760937531, 0.7) -> 100.0
+```
+
+### **_Examples_**
+
+```
+Input: dist(144, 0.3) => Output: 311.83146449201496
+
+Input: dist(92, 0.5) => Output: 92.12909477605366
+
+Input: dist(142, 0.2) => Output: 435.94398509960854
+
+Input: dist(96, 0.2) => Output: 207.8876429946766
+
+
+Input: speed(159, 0.8) => Output: 153.79671564846308
+
+Input: speed(164, 0.7) => Output: 147.91115701756493
+
+Input: speed(153, 0.7) => Output: 142.14404997566152
+
+Input: speed(88, 0.9) => Output: 113.64202099481099
+```
+
+**_NOTES:_**
+
+- Remember to convert the velocity from `km/h` to `m/s` or from `m/s` to `km/h` when necessary.
+- Don't forget the reaction time t: `t = 1`.
+- Don't truncate or round your results.
+
+#
+
+<br />
