@@ -10931,3 +10931,35 @@ Input: speed(88, 0.9) => Output: 113.64202099481099
 #
 
 <br />
+
+# Challenge 235 Sum of prime-indexed elements
+
+My solution -> *[235_sum_of_prime_indexed_elements](235_sum_of_prime_indexed_elements.py)*
+
+## **_Task condition:_**
+
+In this task, you will be given an integer array and your task is to return the sum of elements occupying prime-numbered indices.
+
+The first element of the array is at index `0`.
+
+### **_Examples_**
+
+```
+Input: total([]) => Output: 0
+
+Input: total([1, 2, 3, 4]) => Output: 7
+
+Input: total([1, 2, 3, 4, 5, 6]) => Output: 13
+
+Input: total([1, 2, 3, 4, 5, 6, 7, 8]) => Output: 21
+
+Input: total([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]) => Output: 21
+
+Input: total([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]) => Output: 33
+
+Input: total([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]) => Output: 47
+```
+
+#
+
+<br />
