@@ -11031,3 +11031,38 @@ Input: find_the_ball(0, [(0, 1), (2, 1), (0, 1)]) => Output: 2
 #
 
 <br />
+
+# Challenge 238 Organise duplicate numbers in list
+
+My solution -> *[238_organise_duplicate_numbers_in_list](238_organise_duplicate_numbers_in_list.py)*
+
+## **_Task condition:_**
+
+Sam is an avid collector of numbers. Every time he finds a new number he throws it on the top of his number-pile. Help Sam organise his collection so he can take it to the International Number Collectors Conference in Cologne.
+
+Given an array of numbers, your function should return an array of arrays, where each subarray contains all the duplicates of a particular number. Subarrays should be in the same order as the first occurence of the number they contain:
+
+```
+group([3, 2, 6, 2, 1, 3])
+>>> [[3, 3], [2, 2], [6], [1]]
+```
+
+Assume the input is always going to be an array of numbers. If the input is an empty array, an empty array should be returned.
+
+### **_Examples_**
+
+```
+Input: group([3, 2, 6, 2, 1, 3]) => Output: [[3, 3], [2, 2], [6], [1]]
+
+Input: group([3, 2, 6, 2]) => Output: [[3], [2, 2], [6]]
+
+Input: group([]) => Output: []
+
+Input: group([1, 100, 4, 2, 4]) => Output: [[1], [100], [4, 4], [2]]
+
+Input: group([-1, 1, -1]) => Output: [[-1, -1], [1]]
+```
+
+#
+
+<br />
