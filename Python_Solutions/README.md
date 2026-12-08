@@ -10995,3 +10995,39 @@ Input: latest_clock(9, 1, 2, 5) => Output: "21:59"
 #
 
 <br />
+
+# Challenge 237 The Shell Game
+
+My solution -> *[237_the_shell_game](237_the_shell_game.py)*
+
+## **_Task condition:_**
+
+"The Shell Game" involves cups upturned on a playing surface, with a ball placed underneath one of them. The index of the cups are swapped around multiple times. After that the players will try to find which cup contains the ball.
+
+Your task is as follows. Given the cup that the ball starts under, and list of swaps, return the location of the ball at the end. Cups are given like list indices.
+
+For example, given the starting position `0` and the swaps `[(0, 1), (1, 2), (1, 0)]`:
+
+- The first swap moves the ball from `0` to `1`.
+- The second swap moves the ball from `1` to `2`.
+- The final swap doesn't affect the position of the ball.
+
+So
+
+```
+(start = 0, swaps = [(0, 1), (2, 1), (0, 1)]) --> 2
+```
+
+There will always be at least two cups. You can assume all swaps are valid, and involve two distinct indices.
+
+### **_Examples_**
+
+```
+Input: find_the_ball(5, []) => Output: 5
+
+Input: find_the_ball(0, [(0, 1), (2, 1), (0, 1)]) => Output: 2
+```
+
+#
+
+<br />
