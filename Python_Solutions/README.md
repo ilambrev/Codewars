@@ -11151,3 +11151,65 @@ Input: remove_duplicate_ids(d) => Output: res_d
 #
 
 <br />
+
+# Challenge 240 Sort My Animals
+
+My solution -> *[240_sort_my_animals](240_sort_my_animals.py)*
+
+## **_Task condition:_**
+
+Consider the following class:
+
+```
+class Animal:
+    def __init__(self, name, number_of_legs):
+        self.name = name
+        self.number_of_legs = number_of_legs
+```
+
+Write a method that accepts a list of objects of type Animal, and returns a new list. The new list should be a copy of the original list, sorted first by the animal's number of legs, and then by its name.
+
+If an empty list is passed in, it should return an empty list back.
+
+### **_Examples_**
+
+```
+animals = [
+    Animal("Cat", 4),
+    Animal("Snake", 0),
+    Animal("Dog", 4),
+    Animal("Centipede", 50),
+    Animal("Human", 2),
+    Animal("Bird", 2),
+    Animal("Cow", 4),
+    Animal("Ant", 6)
+]
+
+Input: sort_animals(animals)[0].name => Output: "Snake"
+Input: sort_animals(animals)[0].number_of_legs => Output: 0
+
+Input: sort_animals(animals)[1].name => Output: "Bird"
+Input: sort_animals(animals)[1].number_of_legs => Output: 2
+
+Input: sort_animals(animals)[2].name => Output: "Human"
+Input: sort_animals(animals)[2].number_of_legs => Output: 2
+
+Input: sort_animals(animals)[3].name => Output: "Cat"
+Input: sort_animals(animals)[3].number_of_legs => Output: 4
+
+Input: sort_animals(animals)[4].name => Output: "Cow"
+Input: sort_animals(animals)[4].number_of_legs => Output: 4
+
+Input: sort_animals(animals)[5].name => Output: "Dog"
+Input: sort_animals(animals)[5].number_of_legs => Output: 4
+
+Input: sort_animals(animals)[6].name => Output: "Ant"
+Input: sort_animals(animals)[6].number_of_legs => Output: 6
+
+Input: sort_animals(animals)[7].name => Output: "Centipede"
+Input: sort_animals(animals)[7].number_of_legs => Output: 50
+```
+
+#
+
+<br />
