@@ -11243,3 +11243,41 @@ Input: str_to_hash("") => Output: {}
 #
 
 <br />
+
+# Challenge 242 Upside down numbers
+
+My solution -> *[242_upside_down_numbers](242_upside_down_numbers.py)*
+
+## **_Task condition:_**
+
+Consider the numbers `6969` and `9116`. When you rotate them `180 degrees` (upside down), these numbers remain the same. To clarify, if we write them down on a paper and turn the paper upside down, the numbers will be the same. Try it and see! Some numbers such as `2` or `5` don't yield numbers when rotated.
+
+Given a range, return the count of upside down numbers within that range. For example, `solve(0, 10) = 3`, because there are only `3` upside down `numbers >= 0 and < 10`. They are `0, 1, 8`.
+
+More examples in the test cases.
+
+Good luck!
+
+### **_Examples_**
+
+```
+Input: solve(0, 10) => Output: 3
+
+Input: solve(10, 100) => Output: 4
+
+Input: solve(100, 1000) => Output: 12
+
+Input: solve(1000, 10000) => Output: 20
+
+Input: solve(10000, 15000) => Output: 6
+
+Input: solve(15000, 20000) => Output: 9
+
+Input: solve(60000, 70000) => Output: 15
+
+Input: solve(60000, 130000) => Output: 55
+```
+
+#
+
+<br />
