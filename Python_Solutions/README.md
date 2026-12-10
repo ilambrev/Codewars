@@ -11281,3 +11281,35 @@ Input: solve(60000, 130000) => Output: 55
 #
 
 <br />
+
+# Challenge 243 The Lamp: Revisited
+
+My solution -> *[243_the_lamp_revisited](243_the_lamp_revisited.py)*
+
+## **_Task condition:_**
+
+Define a class called `Lamp`. It will have a string attribute for `color` and boolean attribute, `on`, that will refer to whether the lamp is on or not. Define your class constructor with a parameter for color and assign `on` as `False` on initialize.
+
+Give the lamp an instance method called `toggle_switch` that will switch the value of the `on` attribute.
+
+Define another instance method called `state` that will return `"The lamp is on."` if it's on and `"The lamp is off."` otherwise.
+
+### **_Examples_**
+
+```
+my_lamp = Lamp("Blue")
+
+Input: my_lamp.color => Output: "Blue"
+
+Input: my_lamp.on => Output: False
+
+Input: my_lamp.state() => Output: "The lamp is off."
+
+my_lamp.toggle_switch()
+
+Input: my_lamp.state() => Output: "The lamp is on."
+```
+
+#
+
+<br />
