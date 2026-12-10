@@ -11363,3 +11363,39 @@ Input: solve([1, 23, 2]) => Output: 3
 #
 
 <br />
+
+# Challenge 245 Dbftbs Djqifs
+
+My solution -> *[245_dbftbs_djqifs](245_dbftbs_djqifs.py)*
+
+## **_Task condition:_**
+
+*[Caesar Ciphers](https://en.wikipedia.org/wiki/Caesar_cipher)* are one of the most basic forms of encryption. It consists of a message and a key, and it shifts the letters of the message for the value of the key.
+
+Your task is to create a function encryptor that takes `2` arguments - `key` and `message` - and returns the `encrypted message`.
+
+Make sure to only shift letters, and be sure to keep the cases of the letters the same. All punctuation, numbers, spaces, and so on should remain the same.
+
+Also be aware of keys greater than `26` and less than `-26`. There's only `26` letters in the alphabet!
+
+```
+A message "Caesar Cipher" and a key of "1" returns "Dbftbs Djqifs".
+
+A message "Caesar Cipher" and a key of "-1" returns "Bzdrzq Bhogdq".
+```
+
+### **_Examples_**
+
+```
+Input: encryptor(13, "") => Output: ""
+
+Input: encryptor(13, "Caesar Cipher") => Output: "Pnrfne Pvcure"
+
+Input: encryptor(-5, "Hello World!") => Output: "Czggj Rjmgy!"
+
+Input: encryptor(27, "Whoopi Goldberg") => Output: "Xippqj Hpmecfsh"
+```
+
+#
+
+<br />
