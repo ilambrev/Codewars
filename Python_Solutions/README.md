@@ -11399,3 +11399,45 @@ Input: encryptor(27, "Whoopi Goldberg") => Output: "Xippqj Hpmecfsh"
 #
 
 <br />
+
+# Challenge 246 Next bigger number with the same digits
+
+My solution -> *[246_next_bigger_number_with_the_same_digits](246_next_bigger_number_with_the_same_digits.py)*
+
+## **_Task condition:_**
+
+Create a function that takes a positive integer and returns the next bigger number that can be formed by rearranging its digits. For example:
+
+```
+  12 ==> 21
+ 513 ==> 531
+2017 ==> 2071
+```
+
+If the digits can't be rearranged to form a bigger number, return `-1`:
+
+```
+  9 ==> -1
+111 ==> -1
+531 ==> -1
+```
+
+### **_Examples_**
+
+```
+Input: next_bigger(12) => Output: 21
+
+Input: next_bigger(21) => Output: -1
+
+Input: next_bigger(513) => Output: 531
+
+Input: next_bigger(2017) => Output: 2071
+
+Input: next_bigger(414) => Output: 441
+
+Input: next_bigger(144) => Output: 414
+```
+
+#
+
+<br />
