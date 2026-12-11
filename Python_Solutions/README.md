@@ -11441,3 +11441,54 @@ Input: next_bigger(144) => Output: 414
 #
 
 <br />
+
+# Challenge 247 Life without primes
+
+My solution -> *[247_life_without_primes](247_life_without_primes.py)*
+
+## **_Task condition:_**
+
+Consider an array that has no prime numbers, and none of its elements has any prime digit. It would start with: `[1, 4, 6, 8, 9, 10, 14, 16, 18, 40, 44..]`.
+
+`12` and `15` are not in the list because `2` and `5` are primes.
+
+You will be given an integer `n` and your task will be return the number at that index in the array. For example:
+
+```
+solve(0) = 1
+solve(2) = 6
+```
+
+More examples in the test cases.
+
+Good luck!
+
+### **_Examples_**
+
+```
+Input: solve(10) => Output: 44
+
+Input: solve(50) => Output: 169
+
+Input: solve(100) => Output: 644
+
+Input: solve(150) => Output: 896
+
+Input: solve(200) => Output: 1060
+
+Input: solve(300) => Output: 1668
+
+Input: solve(400) => Output: 4084
+
+Input: solve(500) => Output: 4681
+
+Input: solve(1000) => Output: 9110
+
+Input: solve(2000) => Output: 18118
+
+Input: solve(3000) => Output: 46166
+```
+
+#
+
+<br />
