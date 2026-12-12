@@ -11621,3 +11621,55 @@ Input: zero_plentiful([10, 0, 0, 0]) => Output: 0
 #
 
 <br />
+
+# Challenge 251 Unwanted dollars
+
+My solution -> *[251_unwanted_dollars](251_unwanted_dollars.py)*
+
+## **_Task condition:_**
+
+If you're faced with an input box, like this:
+
+```
+                                         +--------------+
+Enter the price of the item, in dollars: |              |
+                                         +--------------+
+```
+
+do you put the `$` sign in, or not? Inevitably, some people will type a `$` sign and others will leave it out. The instructions could be made clearer - but that won't help those annoying people who never read instructions anyway.
+
+A better solution is to write code that can handle the input whether it includes a `$` sign or not.
+
+So, we need a simple function that converts a string representing a number (possibly with a `$` sign in front of it) into the number itself.
+
+Remember to consider negative numbers (the `-` sign may come either before or after the `$` sign, if there is one), and any extraneous space characters (leading, trailing, or around the `$` sign) that the users might put in. You do not need to handle input with trailing characters other than spaces (e.g. `"1.2 3"` or `"1$"`). If the given string does not represent a number, (either with or without a `$` sign), return `0.0`.
+
+### **_Examples_**
+
+```
+Input: money_value("12.34") => Output: 12.34
+
+Input: money_value(" $5.67") => Output: 5.67
+
+Input: money_value("-0.89") => Output: -0.89
+
+Input: money_value("-$ 0.1") => Output: -0.10
+
+Input: money_value("$-2.3456") => Output: -2.3456
+
+Input: money_value("007") => Output: 7.00
+
+Input: money_value(" $ 89") => Output: 89.0
+
+Input: money_value("   .11") => Output: 0.11
+
+Input: money_value("$.2") => Output: 0.20
+
+Input: money_value("-.34") => Output: -0.34
+
+Input: money_value("$$$") => Output: 0.0
+```
+
+#
+
+<br />
