@@ -11530,3 +11530,35 @@ Input: split_integer(4000, 37) => Output: [108, 108, 108, 108, 108, 108, 108, 10
 #
 
 <br />
+
+# Challenge 249 Number of anagrams in an array of words
+
+My solution -> *[249_number_of_anagrams_in_an_array_of_words](249_number_of_anagrams_in_an_array_of_words.py)*
+
+## **_Task condition:_**
+
+An `anagram` is a word, a phrase, or a sentence formed from another by rearranging its letters. An example of this is `"angel"`, which is an anagram of `"glean"`.
+
+Write a function that receives an array of words, and returns the total number of distinct pairs of anagramic words inside it.
+
+```
+There are 2 anagrams in the array ["dell", "ledl", "abc", "cba"]
+
+There are 7 anagrams in the array ["dell", "ledl", "abc", "cba", "bca", "bac"]
+```
+
+### **_Examples_**
+
+```
+Input: anagram_counter([]) => Output: 0
+
+Input: anagram_counter(["dell", "ledl", "abc", "cba"]) => Output: 2
+
+Input: anagram_counter(["dell", "ledl", "lled", "cba"]) => Output: 3
+
+Input: anagram_counter(["dell", "ledl", "abc", "cba", "bca", "bac", "cab"]) => Output: 11
+```
+
+#
+
+<br />
