@@ -11784,3 +11784,38 @@ Input: one_two_three(19) => Output: [991, 1111111111111111111]
 #
 
 <br />
+
+# Challenge 254 Exercise in Summing
+
+My solution -> *[254_exercise_in_summing](254_exercise_in_summing.py)*
+
+## **_Task condition:_**
+
+Your task is to finish two functions, `minimum_sum()` and `maximum_sum()`, that take `2` parameters:
+
+- `values`: an array of integers with an arbitrary length; may be positive and negative
+- `n`: how many integers should be summed; always `0` or bigger
+
+```
+values = [5, 4, 3, 2, 1];
+minimum_sum(values, 2) #should return 1 + 2 = 3
+maximum_sum(values, 3) #should return 3 + 4 + 5 = 12
+```
+
+All values given to the functions will be integers. Also take care of the following special cases:
+
+- if values is empty, both functions should return `0`
+- if `n` is `0`, both functions should also return `0`
+- if `n` is `larger` than `values's length`, use the `length` instead.
+
+### **_Examples_**
+
+```
+Input: minimum_sum([5, 4, 3, 2, 1], 2) => Output: 3
+
+Input: maximum_sum([5, 4, 3, 2, 1], 3) => Output: 12
+```
+
+#
+
+<br />
