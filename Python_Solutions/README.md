@@ -11750,3 +11750,37 @@ Input: rotate([1, 2, 3, 4, 5], -5) => Output: [1, 2, 3, 4, 5]
 #
 
 <br />
+
+# Challenge 253 Begin your day with a challenge, but an easy one.
+
+My solution -> *[253_begin_your_day_with_a_challenge_but_an_easy_one](253_begin_your_day_with_a_challenge_but_an_easy_one.py)*
+
+## **_Task condition:_**
+
+There are no explanations. You have to create the code that gives the following results in Python:
+
+```
+one_two_three(0) == [0, 0]
+one_two_three(1) == [1, 1]
+one_two_three(2) == [2, 11]
+one_two_three(3) == [3, 111]
+one_two_three(19) == [991, 1111111111111111111]
+```
+
+### **_Examples_**
+
+```
+Input: one_two_three(0) => Output: [0, 0]
+
+Input: one_two_three(1) => Output: [1, 1]
+
+Input: one_two_three(2) => Output: [2, 11]
+
+Input: one_two_three(3) => Output: [3, 111]
+
+Input: one_two_three(19) => Output: [991, 1111111111111111111]
+```
+
+#
+
+<br />
