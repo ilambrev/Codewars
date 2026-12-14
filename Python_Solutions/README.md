@@ -11819,3 +11819,58 @@ Input: maximum_sum([5, 4, 3, 2, 1], 3) => Output: 12
 #
 
 <br />
+
+# Challenge 255 Simple Fun #52: Pair Of Shoes
+
+My solution -> *[255_simple_fun_52_pair_of_shoes](255_simple_fun_52_pair_of_shoes.py)*
+
+## **_Task condition:_**
+
+Yesterday you found some shoes in your room. Each shoe is described by two values:
+
+- `type` indicates if it's a `left` or a `right` shoe;
+- `size` is the `size` of the shoe.
+
+Your task is to check whether it is possible to pair the shoes you found in such a way that each pair consists of a right and a left shoe of an equal size.
+
+```
+For: shoes = [[0, 21], [1, 23], [1, 21], [0, 23]] the output should be True
+
+For: shoes = [[0, 21], [1, 23], [1, 21], [1, 23]] the output should be False
+```
+
+**Input/Output**
+
+- `[input]` 2D integer array `shoes`.
+   - Array of shoes. Each `shoe` is given in the format `[type, size]`, where type is either `0` or `1` for `left` and `right` respectively, and `size` is a `positive integer`.
+   - **Constraints**: `2 ≤ shoes.length ≤ 50`,  `1 ≤ shoes[i][1] ≤ 100`.
+- `[output]` a boolean value
+   - `True` if it is possible to pair the shoes, `False` otherwise.
+
+### **_Examples_**
+
+```
+Input: pair_of_shoes([[0, 21], [1, 23], [1, 21], [0, 23]]) => Output: True
+
+Input: pair_of_shoes([[0, 21], [1, 23], [1, 21], [1, 23]]) => Output: False
+
+Input: pair_of_shoes([[0, 23], [1, 21], [1, 23], [0, 21], [1, 22], [0, 22]]) => Output: True
+
+Input: pair_of_shoes([[0, 23], [1, 21], [1, 23], [0, 21]]) => Output: True
+
+Input: pair_of_shoes([[0, 23], [1, 21], [1, 22], [0, 21]]) => Output: False
+
+Input: pair_of_shoes([[0, 23]]) => Output: False
+
+Input: pair_of_shoes([[0, 23], [1, 23]]) => Output: True
+
+Input: pair_of_shoes([[0, 23], [1, 23], [1, 23], [0, 23]]) => Output: True
+
+Input: pair_of_shoes([[0, 23], [1, 22]]) => Output: False
+
+Input: pair_of_shoes([[0, 23], [1, 23], [1, 23], [0, 23], [0, 23], [0, 23]]) => Output: False
+```
+
+#
+
+<br />
