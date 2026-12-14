@@ -11874,3 +11874,47 @@ Input: pair_of_shoes([[0, 23], [1, 23], [1, 23], [0, 23], [0, 23], [0, 23]]) => 
 #
 
 <br />
+
+# Challenge 256 Next Version
+
+My solution -> *[256_next_version](256_next_version.py)*
+
+## **_Task condition:_**
+
+You're fed up about changing the version of your software manually. Instead, you will create a little script that will make it for you.
+
+**Exercice**
+
+Create a function `next_version()`, that will take a string in parameter, and will return a string containing the next version number.
+
+```
+Current           ->  Next version
+"1.2.3"           ->  "1.2.4"
+"0.9.9"           ->  "1.0.0"
+"1"               ->  "2"
+"1.2.3.4.5.6.7.8" ->  "1.2.3.4.5.6.7.9"
+"9.9"             ->  "10.0"
+```
+
+**Rules**
+
+- All numbers, except the first one, must be lower than `10`: if there are, you have to set them to `0` and increment the next number in sequence.
+- You can assume all tests inputs to be valid.
+
+### **_Examples_**
+
+```
+Input: next_version("1.2.3") => Output: "1.2.4"
+
+Input: next_version("0.9.9") => Output: "1.0.0"
+
+Input: next_version("1") => Output: "2"
+
+Input: next_version("1.2.3.4.5.6.7.8") => Output: "1.2.3.4.5.6.7.9"
+
+Input: next_version("9.9") => Output: "10.0"
+```
+
+#
+
+<br />
