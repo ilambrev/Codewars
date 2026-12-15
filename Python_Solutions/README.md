@@ -11959,3 +11959,55 @@ Input: calculate_string("a1a2b3c.c0c/a1a0b.cc00c") => Output: "12"
 #
 
 <br />
+
+# Challenge 258 Swap Case Using N
+
+My solution -> *[258_swap_case_using_n](258_swap_case_using_n.py)*
+
+## **_Task condition:_**
+
+Your job is to change the given string `s` using a non-negative integer `n`.
+
+Each bit in `n` will specify whether or not to swap the case for each alphabetic character in `s`: if the bit is `1`, swap the case; if its `0`, leave it as is. When you finish with the last bit of `n`, start again with the first bit.
+
+You should skip the checking of bits when a non-alphabetic character is encountered, but they should be preserved in their original positions.
+
+```
+swap("Hello world!", 11)  -->  "heLLO wORLd!"
+```
+
+...because `11` is `1011` in binary, so the `1st`, `3rd`, `4th`, `5th`, `7th`, `8th` and `9th` alphabetical characters have to be swapped:
+
+```
+H e l l o   w o r l d !
+1 0 1 1 1 x 0 1 1 1 0 x
+^   ^ ^ ^    ^ ^ ^
+```
+
+```
+swap("gOOd MOrniNg", 7864)        -->  "GooD MorNIng"
+swap("", 11345)                   -->  ""
+swap("the lord of the rings", 0)  -->  "the lord of the rings"
+```
+
+### **_Examples_**
+
+```
+Input: swap("Hello world!", 11) => Output: "heLLO wORLd!"
+
+Input: swap("the quick broWn fox leapt over the fence", 9) => Output: "The QUicK BrowN foX LeaPT ovER thE FenCE"
+
+Input: swap("eVerybody likes ice cReam", 85) => Output: "EVErYbODy LiKeS IcE creAM"
+
+Input: swap("gOOd MOrniNg", 7864) => Output: "GooD MorNIng"
+
+Input: swap("how are you today?", 12345) => Output: "HOw are yoU TOdaY?"
+
+Input: swap("the lord of the rings", 0) => Output: "the lord of the rings"
+
+Input: swap("", 11345) => Output: ""
+```
+
+#
+
+<br />
