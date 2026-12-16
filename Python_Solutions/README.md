@@ -12147,3 +12147,64 @@ Input: hamming_distance(34013, 702) => Output: 7
 #
 
 <br />
+
+# Challenge 262 Simplify the number!
+
+My solution -> *[262_simplify_the_number](262_simplify_the_number.py)*
+
+## **_Task condition:_**
+
+Given a positive integer as input, return the output as a string in the following format:
+
+Each digit (from left to right) multiplied by the corresponding power of `10`, so that the sum equals the input number.
+
+- If the digit is zero, exclude it from the output;
+- For the last digit, just use the digit itself, without `*1`.
+
+```
+0     -->  ""
+56    -->  "5*10+6"
+60    -->  "6*10"
+999   -->  "9*100+9*10+9"
+10004 -->  "1*10000+4"
+```
+
+**Note**: `input >= 0`
+
+### **_Examples_**
+
+```
+Input: simplify(8964631) => Output: "8*1000000+9*100000+6*10000+4*1000+6*100+3*10+1"
+
+Input: simplify(56) => Output: "5*10+6"
+
+Input: simplify(999) => Output: "9*100+9*10+9"
+
+Input: simplify(11) => Output: "1*10+1"
+
+Input: simplify(991) => Output: "9*100+9*10+1"
+
+Input: simplify(47) => Output: "4*10+7"
+
+Input: simplify(234) => Output: "2*100+3*10+4"
+
+Input: simplify(196587) => Output: "1*100000+9*10000+6*1000+5*100+8*10+7"
+
+Input: simplify(660) => Output: "6*100+6*10"
+
+Input: simplify(600) => Output: "6*100"
+
+Input: simplify(9090) => Output: "9*1000+9*10"
+
+Input: simplify(10104) => Output: "1*10000+1*100+4"
+
+Input: simplify(80008) => Output: "8*10000+8"
+
+Input: simplify(90000) => Output: "9*10000"
+
+Input: simplify(0) => Output: ""
+```
+
+#
+
+<br />
