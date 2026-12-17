@@ -12333,3 +12333,47 @@ Input: sort_array([]) => Output: []
 #
 
 <br />
+
+# Challenge 266 Character with longest consecutive repetition
+
+My solution -> *[266_character_with_longest_consecutive_repetition](266_character_with_longest_consecutive_repetition.py)*
+
+## **_Task condition:_**
+
+For a given string `s` find the character `c` (or `C`) with longest consecutive repetition and return:
+
+```
+(c, l)
+```
+
+where `l` (or `L`) is the length of the repetition. If there are two or more characters with the same `l` return the first in order of appearance.
+
+For empty string return:
+
+```
+('', 0)
+```
+
+Happy coding! :)
+
+### **_Examples_**
+
+```
+Input: longest_repetition("aaaabb") => Output: ('a', 4)
+
+Input: longest_repetition("bbbaaabaaaa") => Output: ('a', 4)
+
+Input: longest_repetition("cbdeuuu900") => Output: ('u', 3)
+
+Input: longest_repetition("abbbbb") => Output: ('b', 5)
+
+Input: longest_repetition("aabb") => Output: ('a', 2)
+
+Input: longest_repetition("ba") => Output: ('b', 1)
+
+Input: longest_repetition("") => Output: ('', 0)
+```
+
+#
+
+<br />
