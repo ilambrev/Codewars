@@ -12261,3 +12261,42 @@ Input: assemble([]) => Output: ''
 #
 
 <br />
+
+# Challenge 264 Anagram difference
+
+My solution -> *[264_anagram_difference](264_anagram_difference.py)*
+
+## **_Task condition:_**
+
+Given two words, how many letters do you have to remove from them to make them anagrams?
+
+- `First word`: c **od** e **w** ar **s** (**4** letters removed)
+- `Second word`: **ha** c **k** er **r** a **nk** (**6** letters removed)
+- `Result`: **10**
+
+**Hints**
+
+- A word is an anagram of another word if they have the same letters (usually in a different order).
+- Do not worry about case. All inputs will be lowercase.
+
+### **_Examples_**
+
+```
+Input: anagram_difference("", "") => Output: 0
+
+Input: anagram_difference("a", "") => Output: 1
+
+Input: anagram_difference("", "a") => Output: 1
+
+Input: anagram_difference("ab", "a") => Output: 1
+
+Input: anagram_difference("ab", "ba") => Output: 0
+
+Input: anagram_difference("ab", "cd") => Output: 4
+
+Input: anagram_difference("codewars", "hackerrank") => Output: 10
+```
+
+#
+
+<br />
