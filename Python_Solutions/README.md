@@ -12300,3 +12300,36 @@ Input: anagram_difference("codewars", "hackerrank") => Output: 10
 #
 
 <br />
+
+# Challenge 265 Sort odd and even numbers in different order
+
+My solution -> *[265_sort_odd_and_even_numbers_in_different_order](265_sort_odd_and_even_numbers_in_different_order.py)*
+
+## **_Task condition:_**
+
+You are given an array of integers. Your task is to sort odd numbers within the array in ascending order, and even numbers in descending order.
+
+Note that zero is an even number. If you have an empty array, you need to return it.
+
+```
+[5, 3, 2, 8, 1, 4]  -->  [1, 3, 8, 4, 5, 2]
+
+odd numbers ascending:   [1, 3,       5   ]
+even numbers descending: [      8, 4,    2]
+```
+
+### **_Examples_**
+
+```
+Input: sort_array([5, 3, 2, 8, 1, 4, 11]) => Output: [1, 3, 8, 4, 5, 2, 11]
+
+Input: sort_array([2, 22, 37, 11, 4, 1, 5, 0]) => Output: [22, 4, 1, 5, 2, 11, 37, 0]
+
+Input: sort_array([1, 111, 11, 11, 2, 1, 5, 0]) => Output: [1, 1, 5, 11, 2, 11, 111, 0]
+
+Input: sort_array([]) => Output: []
+```
+
+#
+
+<br />
