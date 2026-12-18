@@ -12377,3 +12377,63 @@ Input: longest_repetition("") => Output: ('', 0)
 #
 
 <br />
+
+# Challenge 267 Columnize
+
+My solution -> *[267_columnize](267_columnize.py)*
+
+## **_Task condition:_**
+
+You are given an array of strings that need to be spread among `N` columns. Each column's width should be the same as the length of the longest string inside it.
+
+Separate columns with `" | "`, and lines with `"\n"`; content should be left-justified.
+
+`["1", "12", "123", "1234", "12345", "123456"]` should become:
+
+```
+1     
+12    
+123   
+1234  
+12345 
+123456
+```
+
+for 1 column,
+
+```
+1     | 12    
+123   | 1234  
+12345 | 123456
+```
+
+for 2 columns,
+
+```
+1     | 12     | 123 | 1234
+12345 | 123456
+```
+
+for 4 columns.
+
+### **_Examples_**
+
+```
+Input: columnize(["1", "12", "123", "1234", "12345", "123456"], 1) => Output: "1     \n12    \n123   \n1234  \n12345 \n123456"
+
+Input: columnize(["1", "12", "123", "1234", "12345", "123456"], 3) => Output: "1    | 12    | 123   \n1234 | 12345 | 123456"
+
+Input: columnize(["1", "12", "123", "1234", "12345", "123456"], 5) => Output: "1      | 12 | 123 | 1234 | 12345\n123456"
+
+Input: columnize(["1", "12", "123", "1234", "12345", "123456"], 999) => Output: "1 | 12 | 123 | 1234 | 12345 | 123456"
+
+Input: columnize(["", "12", "123", "", "12345", ""], 2) => Output: "      | 12\n123   |   \n12345 |   "
+
+Input: columnize(["", "", "", ""], 2) => Output: " | \n | "
+
+Input: columnize(["1          ", "12", "123", "1234", "12345", "      "], 2) => Output: "1           | 12    \n123         | 1234  \n12345       |       "
+```
+
+#
+
+<br />
