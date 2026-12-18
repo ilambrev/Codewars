@@ -12437,3 +12437,48 @@ Input: columnize(["1          ", "12", "123", "1234", "12345", "      "], 2) => 
 #
 
 <br />
+
+# Challenge 268 Loneliest character
+
+My solution -> *[268_loneliest_character](268_loneliest_character.py)*
+
+## **_Task condition:_**
+
+Complete the function which accepts a string and returns an array of character(s) that have the most spaces to their right and left.
+
+**Notes**
+
+- the string can have leading/trailing spaces - you should not count them;
+- the strings contain only unique characters from `a` to `z`;
+- the order of characters in the returned array doesn't matter;
+
+```
+"a b  c"                        -->  ['b']
+"a bcs           d k"           -->  ['d']
+"    a b  sc     p     t   k"   -->  ['p']
+"a  b  c  de"                   -->  ['b', 'c']
+"     a  b  c de        "       -->  ['b']
+"abc"                           -->  ['a', 'b', 'c']
+```
+
+Good luck!
+
+### **_Examples_**
+
+```
+Input: sorted(loneliest("a")) => Output: ["a"]
+
+Input: sorted(loneliest("abc d   ef  g   h i j      ")) => Output: ["g"]
+
+Input: sorted(loneliest("a   b   c ")) => Output: ["b"]
+
+Input: sorted(loneliest("  abc  d  z    f gk s ")) => Output: ["z"]
+
+Input: sorted(loneliest("a  b  c  de  ")) => Output: ["b", "c"]
+
+Input: sorted(loneliest("abc")) => Output: ["a", "b", "c"]
+```
+
+#
+
+<br />
