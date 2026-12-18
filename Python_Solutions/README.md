@@ -12482,3 +12482,40 @@ Input: sorted(loneliest("abc")) => Output: ["a", "b", "c"]
 #
 
 <br />
+
+# Challenge 269 Inserting multiple strings into another string
+
+My solution -> *[269_inserting_multiple_strings_into_another_string](269_inserting_multiple_strings_into_another_string.py)*
+
+## **_Task condition:_**
+
+Dear Coder,
+
+We at `[SomeLargeCompany]` have decided to expand on the functionality of our online text editor.
+
+We have written a new function that accepts a phrase, a word and an array of indexes. We want this function to return the phrase, with the word inserted at each of the indexes given by the array.
+
+However, our current function only gets the first insertion right, but all of the following ones are out of place!
+
+Please fix this for us, and you will be showered with money.
+
+Yours Sincerely, `[SomeLargeCompany]`
+
+**Notes**
+
+- the indicies are always in range and passed as a sorted array;
+- if the index array is empty, just return the initial phrase
+
+### **_Examples_**
+
+```
+Input: insert_at_indexes("I like codewars! It makes me happy.", " really", [1, 28]) => Output: "I really like codewars! It makes me really happy."
+
+Input: insert_at_indexes("I really like codewars! It makes me really happy.", "'d", [1, 26]) => Output: "I'd really like codewars! It'd makes me really happy."
+
+Input: insert_at_indexes("'I' write a wi said Phi", "ll", [3, 14, 24]) => Output: "'I'll write a will said Phill"
+```
+
+#
+
+<br />
