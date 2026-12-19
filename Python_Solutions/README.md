@@ -12665,3 +12665,57 @@ Input: assistance(105) => Output: "1 red, 1 yellow, lock"
 #
 
 <br />
+
+# Challenge 272 Minimum difference in duplicate characters
+
+My solution -> *[272_minimum_difference_in_duplicate_characters](272_minimum_difference_in_duplicate_characters.py)*
+
+## **_Task condition:_**
+
+Write a function that takes a string and finds a repeating character in the string (there may be multiple repeating characters). The function should return the minimum difference between the indices of these characters, and the character itself.
+
+> _For example, in the string `"aabcba"`, the minimum position difference of repeated characters will be equal to `1`, since for the character `a`, the position difference is `1`._
+
+The output should be in the form of an array.
+
+- If there are no duplicate characters in the string, it should return `None`.
+- The string can only contain `lowercase` letters, and nothing else!!! (an empty string is not allowed).
+- If the difference between repeated characters is the same, return the first minimal difference encountered.
+
+```
+"aa" -> (1, 'a')
+
+"aabbca" -> (1, 'a')
+
+"abka" -> (3, 'a')
+
+"abcded" -> (2, 'd')
+
+"abbbbbc" -> (1, 'b')
+
+"abc" => None
+```
+
+### **_Examples_**
+
+```
+Input: min_repeating_character_difference("aabbca") => Output: (1, 'a')
+
+Input: min_repeating_character_difference("abded") => Output: (2, 'd')
+
+Input: min_repeating_character_difference("abbbbbc") => Output: (1, 'b')
+
+Input: min_repeating_character_difference("aa") => Output: (1, 'a')
+
+Input: min_repeating_character_difference("aba") => Output: (2, 'a')
+
+Input: min_repeating_character_difference("asdfghjk") => Output: None
+
+Input: min_repeating_character_difference("abcde") => Output: None
+
+Input: min_repeating_character_difference("qwertyuiopasdfghjklcvbn") => Output: None
+```
+
+#
+
+<br />
