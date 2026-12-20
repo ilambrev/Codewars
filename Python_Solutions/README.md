@@ -12767,3 +12767,79 @@ Input: group_cities([]) => Output: []
 #
 
 <br />
+
+# Challenge 274 Spin the sentence
+
+My solution -> *[274_spin_the_sentence](274_spin_the_sentence.py)*
+
+## **_Task condition:_**
+
+In this task you will have to modify a sentence so it meets the following rules:
+
+- convert every word backwards that is:
+
+```
+longer than 6 characters
+```
+
+**OR**
+
+```
+has 2 or more "T" or "t" in it
+```
+
+- convert every word uppercase that is:
+
+```
+exactly 2 characters long
+```
+
+**OR**
+
+```
+before a comma
+```
+
+- convert every word to a "0" that is:
+
+```
+exactly one character long
+```
+
+**NOTES:**
+
+```
+Punctuation must not be touched. if a word is 6 characters long, and a "." is behind it,
+it counts as 6 characters so it must not be flipped, but if a word is 7 characters long,
+it must be flipped but the "." must stay at the end of the word.
+-----------------------------------------------------------------------------------------
+Only the first transformation applies to a given word, for example "companions,"
+will be "snoinapmoc," and not "SNOINAPMOC,".
+-----------------------------------------------------------------------------------------
+As for special characters like apostrophes or dashes, they count as normal characters, 
+so e.g "sand-colored" must be transformed to "deroloc-dnas".
+```
+
+### **_Examples_**
+
+```
+Input: spin_solve("Welcome.") => Output: "emocleW."
+
+Input: spin_solve("If a man does not keep pace with his companions, perhaps it is because he hears a different drummer.") => Output: "IF 0 man does not keep pace with his snoinapmoc, spahrep IT IS esuaceb HE hears 0 tnereffid remmurd."
+
+Input: spin_solve("As Grainier drove along in the wagon behind a wide, slow, sand-colored mare, clusters of orange butterflies exploded off the purple blackish piles of bear sign and winked and winked and fluttered magically like leaves without trees.") => Output: "AS reiniarG drove along IN the wagon behind 0 WIDE, SLOW, deroloc-dnas MARE, sretsulc OF orange seilfrettub dedolpxe off the purple hsikcalb piles OF bear sign and winked and winked and derettulf yllacigam like leaves tuohtiw trees."
+
+Input: spin_solve("You should check the mileage on your car since you've been driving it so much, and because it's starting to make weird noises.") => Output: "You should check the egaelim ON your car since you've been gnivird IT SO MUCH, and esuaceb it's gnitrats TO make weird noises."
+
+Input: spin_solve("Wherever you go, you can always find beauty.") => Output: "reverehW you GO, you can always find beauty."
+
+Input: spin_solve("Action is indeed, commmmmmmming.") => Output: "Action IS INDEED, gnimmmmmmmmoc."
+
+Input: spin_solve("Mother, please, help, me.") => Output: "MOTHER, PLEASE, HELP, ME."
+
+Input: spin_solve("Jojojo, jojo, tata man kata.") => Output: "JOJOJO, JOJO, atat man kata."
+```
+
+#
+
+<br />
