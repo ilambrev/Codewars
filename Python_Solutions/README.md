@@ -12843,3 +12843,47 @@ Input: spin_solve("Jojojo, jojo, tata man kata.") => Output: "JOJOJO, JOJO, atat
 #
 
 <br />
+
+# Challenge 275 Decipher Student Messages
+
+My solution -> *[275_decipher_student_messages](275_decipher_student_messages.py)*
+
+## **_Task condition:_**
+
+Two students are giving each other test answers during a test. They don't want to be caught so they are sending each other coded messages.
+
+For example one student is sending the following message: `"Answer to Number 5 Part b"`. He starts with a square grid (in this example a `5x5` grid) and he writes the message down, including with spaces:
+
+```
+Answe
+r to 
+Numbe
+r 5 P
+art b
+```
+
+He then starts writing the message down one column at a time, from the top to the bottom. The encoded message is now: `"ArNran u rstm5twob  e ePb"`
+
+You are the teacher of this class. Your job is to decipher the messages and bust the students.
+
+Complete the function that takes one parameter (`the encoded message`) and return the original message.
+
+**Note**: The length of the string is always going to be a perfect square.
+
+Have fun !!!
+
+### **_Examples_**
+
+```
+Input: decipher_message("ArNran u rstm5twob  e ePb") => Output: "Answer to Number 5 Part b"
+
+Input: decipher_message("ArNran u rstm8twob  e ePc") => Output: "Answer to Number 8 Part c"
+
+Input: decipher_message("7660yyyay59y9y85") => Output: "7yy96y5y6y980ay5"
+
+Input: decipher_message(" 5y7622a067 8y62") => Output: " 608526yy2767a 2"
+```
+
+#
+
+<br />
