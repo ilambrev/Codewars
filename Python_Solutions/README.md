@@ -12887,3 +12887,63 @@ Input: decipher_message(" 5y7622a067 8y62") => Output: " 608526yy2767a 2"
 #
 
 <br />
+
+# Challenge 276 Clocky Mc Clock-Face
+
+My solution -> *[276_clocky_mc_clock_face](276_clocky_mc_clock_face.py)*
+
+## **_Task condition:_**
+
+Due to lack of maintenance the minute-hand has fallen off Town Hall clock face.
+
+And because the local council has lost most of our tax money to an elaborate email scam there are no funds to fix the clock properly.
+
+Instead, they are asking for volunteer programmers to write some code that tell the time by only looking at the remaining hour-hand!
+
+What a bunch of cheapskates!
+
+Can you do it?
+
+Given the `angle` (in degrees) of the hour-hand, return the time in `12` hour `HH:MM` format. Round down to the nearest minute.
+
+```
+12:00 = 0 degrees
+
+03:00 = 90 degrees
+
+06:00 = 180 degrees
+
+09:00 = 270 degrees
+
+12:00 = 360 degrees
+```
+
+
+
+### **_Examples_**
+
+```
+Input: what_time_is_it(0) => Output: "12:00"
+
+Input: what_time_is_it(360) => Output: "12:00"
+
+Input: what_time_is_it(90) => Output: "03:00"
+
+Input: what_time_is_it(180) => Output: "06:00"
+
+Input: what_time_is_it(270) => Output: "09:00"
+
+Input: what_time_is_it(30) => Output: "01:00"
+```
+
+**_NOTES:_**
+
+- 0 <= `angle` <= 360;
+- Do not make any `AM` or `PM` assumptions for the `HH:MM` result. They are indistinguishable for this task.
+   - `3` o'clock is `03:00`, not `15:00`;
+   - `7` minutes past midnight is `12:07`;
+   - `7` minutes past noon is also `12:07`;
+
+#
+
+<br />
