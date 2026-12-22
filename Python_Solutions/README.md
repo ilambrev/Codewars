@@ -13013,3 +13013,51 @@ Input: num_primorial(9) => Output: 223092870
 #
 
 <br />
+
+# Challenge 278 Sum of Two Integers
+
+My solution -> *[278_sum_of_two_integers](278_sum_of_two_integers.py)*
+
+## **_Task condition:_**
+
+**Given** Two integers `a`, `b` , **find** `The sum` of them , **BUT You are not allowed** to use the operators `+` and `-`.
+
+```
+1 - add(5, 19) ==> return (24) 
+
+2 - add(-27, 18) ==> return (-9)
+
+3 - add(-14, -16) ==> return (-30)
+```
+
+### **_Examples_**
+
+```
+Input: add(1, 2) => Output: 3
+
+Input: add(5, 19) => Output: 24
+
+Input: add(23, 17) => Output: 40
+
+Input: add(-14, -16) => Output: -30
+
+Input: add(-50, -176) => Output: -226
+
+Input: add(-10, -29) => Output: -39
+
+Input: add(-13, 13) => Output: 0
+
+Input: add(-27, 18) => Output: -9
+
+Input: add(-90, 30) => Output: -60
+```
+
+**_NOTES:_**
+
+- **The numbers** (`a, b`) may be positive, negative values or zeros.
+- **Returning value** will be an integer.
+- **Python**: `reduce`, `eval`, `exec`, `operator`, `.add`, `__add__`, `__sub__`, `.sub` are prohibited.
+
+#
+
+<br />
