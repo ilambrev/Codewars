@@ -12918,8 +12918,6 @@ Given the `angle` (in degrees) of the hour-hand, return the time in `12` hour `H
 12:00 = 360 degrees
 ```
 
-
-
 ### **_Examples_**
 
 ```
@@ -12943,6 +12941,74 @@ Input: what_time_is_it(30) => Output: "01:00"
    - `3` o'clock is `03:00`, not `15:00`;
    - `7` minutes past midnight is `12:07`;
    - `7` minutes past noon is also `12:07`;
+
+#
+
+<br />
+
+# Challenge 277 Primorial Of a Number
+
+My solution -> *[277_primorial_of_a_number](277_primorial_of_a_number.py)*
+
+## **_Task condition:_**
+
+**Definition (Primorial Of a Number)**
+
+_Is similar to factorial of a number, **In primorial**, not all the natural numbers get multiplied, **only prime numbers are multiplied to calculate the primorial of a number**. It's denoted with P<sub>#</sub> and it is the product of the first n prime numbers._
+
+**Task**
+
+_**Given** a number N, **calculate its primorial**._
+
+**Notes**
+
+_Only **positive** numbers will be passed (N > 0)._
+
+**Input >> Output Examples:**
+
+```
+1 - num_primorial(3) ==> return (30)
+```
+
+**_Explanation:_**
+
+_**Since** the passed number is (3), **then the primorial** should obtained by multiplying `2 * 3 * 5 = 30`._
+
+Mathematically written as , **_P<sub>3</sub>#_ = 30**.
+
+```
+2 - num_primorial(5) ==> return (2310)
+```
+
+**_Explanation:_**
+
+_**Since** the passed number is (5), **then the primorial** should obtained by multiplying `2 * 3 * 5 * 7 * 11 = 2310`._
+
+Mathematically written as , **_P<sub>5</sub>#_ = 2310**.
+
+```
+3 - num_primorial(6) ==> return (30030)
+```
+
+**_Explanation:_**
+
+_**Since** the passed number is (6), **then the primorial** should obtained by multiplying `2 * 3 * 5 * 7 * 11 * 13 = 30030`._
+
+Mathematically written as , **_P<sub>6</sub>#_ = 30030**.
+
+### **_Examples_**
+
+```
+Input: num_primorial(3) => Output: 30
+
+Input: num_primorial(4) => Output: 210
+
+Input: num_primorial(5) => Output: 2310
+
+Input: num_primorial(8) => Output: 9699690
+
+Input: num_primorial(9) => Output: 223092870
+```
 
 #
 
