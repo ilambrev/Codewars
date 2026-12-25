@@ -13178,3 +13178,88 @@ Input: alphabet_war("mb**qwwp**dm") => Output: "Let's fight again!"
 #
 
 <br />
+
+# Challenge 281 Seven-segment display: how many switches?
+
+My solution -> *[281_seven_segment_display_how_many_switches](281_seven_segment_display_how_many_switches.py)*
+
+## **_Task condition:_**
+
+A *[seven-segment display](https://en.wikipedia.org/wiki/Segment_display#Seven-segment_display)* is an electronic device used to show decimal numerals. It consists of seven segments arranged in a rectangular shape. There are two vertical segments on each side and one horizontal segment at the top, middle, and bottom. By activating specific combinations of segments, the display can represent all decimal digits.
+
+You are working on a maker project involving a seven-segment display component. Your goal is to verify its functionality and understand how it operates.
+
+**Working with segments**
+
+Digits are displayed with segments as follows:
+
+```
+ _     _  _       _   _  _   _   _
+| | |  _| _| |_| |_  |_   | |_| |_|
+|_| | |_  _|   |  _| |_|  | |_|  _|
+```
+
+A conventional way to indicate individual segments is to label them with letters `a`, `b`, `c`, `d`, `e`, `f`, `g`, arranged as follows:
+
+```
+ aaaa 
+f    b
+f    b
+ gggg
+e    c
+e    c
+ dddd
+```
+
+Each **segment** can switch its state from `off` to `on` or vice versa. Depending on the digit currently displayed, certain segments are `on` and others `off`. When a new digit is displayed, some segments may switch their state, while others may remain unchanged. Here are a few examples:
+
+- when the display transitions from digit `6` to `8`, segment `b` turns `on`: the number of segment switches is `1`.
+- when the display transitions from digit `2` to `3`, segment `e` turns `off` and segment `c` turns `on`: the number of segment switches is `2`.
+- when the display transitions from blank state to digit `8`, `all` segments turn `on`: the number of segment switches is `7`.
+
+One or more seven-segment displays can be arranged together to compose a display board. The amount of displays corresponds to the board size. For instance, a display board of size `4` can display any `4-digit` number from `0` to `9999`. When a number requires less digits then the display board size, it is displayed aligned to the right, and the components for the unused digits are blank.
+
+**Your task**
+
+Your task is to write a solution that takes two parameters:
+
+- `size`: the size of the display board, i.e. the number of digits (size can be `1` or more)
+- `sequence`: a sequence of integers, each composed of a number of digits between `1` and size
+
+and returns the total number of segment switches performed by the display board throughout the sequence.
+
+Note initially the display board is blank, meaning all segments for `all digit positions` are `off`, and upon completion the last number of the sequence remains displayed.
+
+### **_Examples_**
+
+```
+Input: count_segment_switches(1, [0]) => Output: 6
+
+Input: count_segment_switches(1, [1]) => Output: 2
+
+Input: count_segment_switches(1, [2]) => Output: 5
+
+Input: count_segment_switches(1, [3]) => Output: 5
+
+Input: count_segment_switches(1, [4]) => Output: 4
+
+Input: count_segment_switches(1, [5]) => Output: 5
+
+Input: count_segment_switches(1, [6]) => Output: 6
+
+Input: count_segment_switches(1, [7]) => Output: 3
+
+Input: count_segment_switches(1, [8]) => Output: 7
+
+Input: count_segment_switches(1, [9]) => Output: 6
+
+Input: count_segment_switches(1, [2, 3, 7]) => Output: 9
+
+Input: count_segment_switches(1, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]) => Output: 34
+
+Input: count_segment_switches(2, [14, 8, 0, 8, 11, 10, 12]) => Output: 27
+```
+
+#
+
+<br />
