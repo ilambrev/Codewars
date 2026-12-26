@@ -13263,3 +13263,48 @@ Input: count_segment_switches(2, [14, 8, 0, 8, 11, 10, 12]) => Output: 27
 #
 
 <br />
+
+# Challenge 282 One Line Task: The sum of a 3-dimensional array 
+
+My solution -> *[282_one_line_task_the_sum_of_a_3_dimensional_array](282_one_line_task_the_sum_of_a_3_dimensional_array.py)*
+
+## **_Task condition:_**
+
+Write a function `cube_matrix_sum()` that calculates the sum of the elements of a `3-dimensional` array.
+
+The function should be one line long and less than `48` characters long.
+
+Imports are prohibited.
+
+```
+cube_matrix = [
+  [[1, 2, 3], [4, 5, 6], [7, 8, 9]],
+  [[10, 11, 12], [13, 14, 15], [16, 17, 18]],
+  [[19, 20, 21], [22, 23, 24], [25, 26, 27]]
+]
+cube_matrix_sum(cube_matrix) == 378
+```
+
+All elements of an array of type int or float. There may be negative elements.
+
+### **_Examples_**
+
+```
+cube_matrix_1 = [
+    [[1, 2, 3], [4, 5, 6], [7, 8, 9]],
+    [[10, 11, 12], [13, 14, 15], [16, 17, 18]],
+    [[19, 20, 21], [22, 23, 24], [25, 26, 27]]
+]
+Input: cube_matrix_sum(cube_matrix_1) => Output: 378
+
+cube_matrix_2 = [
+    [[0, 1, 0], [-1, 0, 0], [0, 0, 0]],
+    [[-1, 0, 0], [0, 0, 0], [1, 0, 0]],
+    [[0, 0, 0], [1.1, 0, 0], [-1.1, 0, 0]]
+]
+Input: cube_matrix_sum(cube_matrix_2) => Output: 0
+```
+
+#
+
+<br />
