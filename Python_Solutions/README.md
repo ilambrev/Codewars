@@ -13264,7 +13264,7 @@ Input: count_segment_switches(2, [14, 8, 0, 8, 11, 10, 12]) => Output: 27
 
 <br />
 
-# Challenge 282 One Line Task: The sum of a 3-dimensional array 
+# Challenge 282 One Line Task: The sum of a 3-dimensional array
 
 My solution -> *[282_one_line_task_the_sum_of_a_3_dimensional_array](282_one_line_task_the_sum_of_a_3_dimensional_array.py)*
 
@@ -13303,6 +13303,59 @@ cube_matrix_2 = [
     [[0, 0, 0], [1.1, 0, 0], [-1.1, 0, 0]]
 ]
 Input: cube_matrix_sum(cube_matrix_2) => Output: 0
+```
+
+#
+
+<br />
+
+# Challenge 283 Custom Licence Plate
+
+My solution -> *[283_custom_licence_plate](283_custom_licence_plate.py)*
+
+## **_Task condition:_**
+
+**Story**
+
+In the fictional country of Bugliem, you can ask for a custom licence plate on your car, provided that it meets the followoing criteria:
+
+- it's `2-8` characters long;
+- it contains only letters `A-Z`, numbers `0-9`, and dashes `-`;
+- letters and numbers are separated by a dash;
+- it doesn't start or end with a dash, and it doesn't have consecutive dashes;
+- it's not made up of numbers only;
+
+You also have to pay 1000 local units to obtain one, although this will not be tested.
+
+**Task**
+
+To make the life of the local authorities easier (and get your driving record cleaned), you need to implement a function that accepts an ascii input string, and returns the number plate if possible.
+
+You have to replace all special characters and spaces with dashes (consecutive characters should be replaced with a single dash), and truncate the result to maximum `8` characters (if longer). If the result complies with the above criteria, return it capitalized; otherwise return `"not possible"`.
+
+```
+"mercedes"    -->  "MERCEDES"
+"anter69"     -->  "ANTER-69"
+"1st"         -->  "1-ST"
+"~c0d3w4rs~"  -->  "C-0-D-3"
+"I'm cool!"   -->  "I-M-COOL"
+"1337"        -->  "not possible"
+```
+
+### **_Examples_**
+
+```
+Input: licence_plate("mercedes") => Output: "MERCEDES"
+
+Input: licence_plate("anter69") => Output: "ANTER-69"
+
+Input: licence_plate("1st") => Output: "1-ST"
+
+Input: licence_plate("~c0d3w4rs~") => Output: "C-0-D-3"
+
+Input: licence_plate("I'm cool!") => Output: "I-M-COOL"
+
+Input: licence_plate("1337") => Output: "not possible"
 ```
 
 #
