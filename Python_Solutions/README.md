@@ -13361,3 +13361,101 @@ Input: licence_plate("1337") => Output: "not possible"
 #
 
 <br />
+
+# Challenge 284 Sales report
+
+My solution -> *[284_sales_report](284_sales_report.py)*
+
+## **_Task condition:_**
+
+Imagine you run a business selling some products. Every evening, you run a program that generates a report on the day's sales. The products are grouped into product groups and the report tells you the day's revenue for each product, group, and the grand total. The program takes as input a sequence of tuples (`product_id`, `group_id`, `value`), where `value` is the value sold for for each of the given products. The input is subject to the following constraints:
+
+1. Each `product` has a unique `product_id` consisting of a `string of four digits`.
+2. Each `product` belongs to a `unique group`.
+3. Each `group` has a unique `group_id` consisting of a `string of three digits`.
+4. The input may contain multiple tuples with the same `product_id`.
+5. The `value` reported for a product is the `sum of the values` of all tuples that have the product's `product_id`.
+6. The input is sorted by `group_id` and then by `product_id`.
+7. The value is given as a positive integer.
+8. The type of the input is unknown other than that it is iterable.
+
+The output of the program is a string that, when printed, follows the format of the following example:
+
+```
+Group: 001
+    Product: 0001 Value:     12
+    Product: 0012 Value:   1032
+    Group total:                  1044
+
+Group: 007                
+    Product: 0027 Value:    207
+    Product: 0112 Value:  12119
+    Product: 1009 Value:    200
+    Group total:                 12526
+
+Total:                           13570
+```
+
+Do not use tabs in the output, but make sure to insert the correct amount of spaces. Do not include any whitespace at the end of a line. The values may have up to `six digits` and a `single space` separates each column. The `groups` must appear in `ascending order` of their `group_id`. The `products` within each group must appear in `ascending order` of their `product_id`.
+
+Write a function `generate_report(records)` that generates the report for given input records.
+
+Example: Let the input be:
+
+```
+[('0001', '001', 12), ('0012', '001', 1000), ('0012', '001', 32), ('0027', '007', 207), ('0112', '007', 12119), ('1009', '007', 200)] 
+```
+
+Then the output shall be as shown in the example above.
+
+### **_Examples_**
+
+```
+records = (
+    ("0001", "001", 12),
+    ("0012", "001", 1000),
+    ("0012", "001", 32),
+    ("0027", "007", 207),
+    ("0112", "007", 12119),
+    ("1009", "007", 200)
+)
+
+Input: generate_report([])
+Output: "Total:                               0"
+
+Input: generate_report(records[:1])
+Output: """\
+Group: 001
+    Product: 0001 Value:     12
+    Group total:                    12
+
+Total:                              12"""
+
+Input: generate_report(records[:2])
+Output: """\
+Group: 001
+    Product: 0001 Value:     12
+    Product: 0012 Value:   1000
+    Group total:                  1012
+
+Total:                            1012"""
+
+Input: generate_report(records)
+Output: """\
+Group: 001
+    Product: 0001 Value:     12
+    Product: 0012 Value:   1032
+    Group total:                  1044
+
+Group: 007
+    Product: 0027 Value:    207
+    Product: 0112 Value:  12119
+    Product: 1009 Value:    200
+    Group total:                 12526
+
+Total:                           13570"""
+```
+
+#
+
+<br />
