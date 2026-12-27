@@ -13459,3 +13459,51 @@ Total:                           13570"""
 #
 
 <br />
+
+# Challenge 285 Simple Fun #283: Censor The Forbidden Words
+
+My solution -> *[285_simple_fun_283_censor_the_forbidden_words](285_simple_fun_283_censor_the_forbidden_words.py)*
+
+## **_Task condition:_**
+
+`Codewars Weekly` has gained popularity in the past months and is receiving lots of fan letters. Unfortunately, some of the readers use offensive words and the editor wants to keep the magazine family friendly.
+
+To manage this, you have been asked to implement a censorship algorithm. You will be given the fan letter `text` and a list of `forbidden_words`. Your algorithm should replace all occurrences of the forbidden words in the text with sequences of asterisks of the same length.
+
+Be careful to censor only words, no one want to see `"classic"` spelled as `"cl***ic"`.
+
+**Input / Output**
+
+`[input]` string `text`
+
+Text to censor, composed of mixed case English (or non-English, for random cases) words separated by a single whitespace character each. No punctuation is used. All words may consist of Latin alphabet letters only.
+
+`[input]` string array `forbidden_words`
+
+The list of words to censor, all in lowercase.
+
+`[output]` a string
+
+The censored text. Its length should be the same as the length of text.
+
+For `text = "The cat does not like the fire"` and `forbiddenWords = ["cat","fire"]`, the output should be `"The *** does not like the ****"`.
+
+### **_Examples_**
+
+```
+Input: censor_this("The cat does not like the fire", ["cat", "fire"]) => Output: "The *** does not like the ****"
+
+Input: censor_this("The cat does not like the therapy", ["the", "like"]) => Output: "*** cat does not **** *** therapy"
+
+Input: censor_this("Javascript is the BEST programming language and LOLCODE is the Worst", ["worst", "best"]) => Output: "Javascript is the **** programming language and LOLCODE is the *****"
+
+Input: censor_this("A bald eagle is a worthy adversary", ["bald", "a"]) => Output: "* **** eagle is * worthy adversary"
+
+Input: censor_this("The MAGIC words are fiz buzz and plaf", []) => Output: "The MAGIC words are fiz buzz and plaf"
+
+Input: censor_this("The MAGIC words are fiz buzz and plaf", ["fluzz", "z", "ping", "narf", "tedd", "troz", "zort"]) => Output: "The MAGIC words are fiz buzz and plaf"
+```
+
+#
+
+<br />
