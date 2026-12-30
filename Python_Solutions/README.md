@@ -13770,3 +13770,45 @@ Input: smile('(((-)(((-)))(-)))') => Output: '(((-)(((-)))(-)))'
 #
 
 <br />
+
+# Challenge 291 Clay Pigeon Shooting
+
+My solution -> *[291_clay_pigeon_shooting](291_clay_pigeon_shooting.py)*
+
+## **_Task condition:_**
+
+Pete and his mate Phil are out in the countryside shooting clay pigeons with a shotgun - amazing fun.
+
+They decide to have a competition. `3` rounds, `2` shots each. Winner is the one with the most hits.
+
+Some of the clays have something attached to create lots of smoke when hit, guarenteed by the packaging to generate "real excitement!" (genuinely this happened). None of the explosive things actually worked, but for this task lets say they did.
+
+For each round you will receive the following format:
+
+`[{"P1": "XX", "P2": "XO"}, True]`
+
+That is an array containing an object and a boolean. `P1` represents `Pete`, `P2` represents `Phil`. `X` represents a `hit` and `O` represents a `miss`. If the boolean is `True`, any hit is worth `2`. If it is `False`, any hit is worth `1`.
+
+Find out who won. If it's `Pete`, return `"Pete Wins!"`. If it is `Phil`, return `"Phil Wins!"`. If the scores are `equal`, return `"Draw!"`.
+
+Note that as there are three rounds, the actual input (`x`) will look something like this:
+
+`[[{"P1": "XX", "P2": "XO"}, True], [{"P1": "OX", "P2": "OO"}, False], [{"P1": "XX", "P2": "OX"}, True]]`
+
+### **_Examples_**
+
+```
+Input: shoot([[{"P1": "XX", "P2": "XO"}, True], [{"P1": "OX", "P2": "OO"}, False], [{"P1": "XX", "P2": "OX"}, True]]) => Output: "Pete Wins!"
+
+Input: shoot([[{"P1": "XX", "P2": "XO"}, False], [{"P1": "OX", "P2": "XX"}, False], [{"P1": "OO", "P2": "XX"}, True]]) => Output: "Phil Wins!"
+
+Input: shoot([[{"P1": "OO", "P2": "XX"}, False], [{"P1": "OO", "P2": "XX"}, False], [{"P1": "XX", "P2": "OO"}, True]]) => Output: "Draw!"
+
+Input: shoot([[{"P1": "XX", "P2": "XX"}, True], [{"P1": "XX", "P2": "OX"}, False], [{"P1": "OO", "P2": "OX"}, True]]) => Output: "Phil Wins!"
+
+Input: shoot([[{"P1": "XX", "P2": "XX"}, True], [{"P1": "OO", "P2": "OO"}, False], [{"P1": "XX", "P2": "XX"}, True]]) => Output: "Draw!"
+```
+
+#
+
+<br />
