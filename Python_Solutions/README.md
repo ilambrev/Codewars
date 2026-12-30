@@ -13722,3 +13722,51 @@ Input: align_right("Two lines, I am", 10) => Output: 'Two lines,\n      I am'
 #
 
 <br />
+
+# Challenge 290 Make everyone happy :)
+
+My solution -> *[290_make_everyone_happy](290_make_everyone_happy.py)*
+
+## **_Task condition:_**
+
+We often use smiley faces in correspondence with other people. They allow us to quickly show our reaction to the person(s) we are talking to.
+
+But one day you wanted to make your correspondence more joyful. So today you have the opportunity to make it happen.
+
+Your task will be to replace sad emoticons with funny ones.
+
+The emoticons, will be represented from:
+
+- Eyes: marked as `:`, `;` or `=`
+- Nose (optional): marked as `-` or `~`
+- Mouth: marked as `(` or `[`
+
+```
+smile("Howdy :(")  // should return "Howdy :)"
+smile("Never be sad =[")  // should return "Never be sad =]"
+smile("Change this `=(` and this `:[`")  // should return "Change this `=)` and this `:]`"
+```
+
+### **_Examples_**
+
+```
+Input: smile('Howdy :(') => Output: 'Howdy :)'
+
+Input: smile('Never be sad =[') => Output: 'Never be sad =]'
+
+Input: smile('It\'s been raining all day ;-(') => Output: 'It\'s been raining all day ;-)'
+
+Input: smile('My friend got married ;~[') => Output: 'My friend got married ;~]'
+
+Input: smile('Change this `=(` and this `:[`') => Output: 'Change this `=)` and this `:]`'
+
+Input: smile('Funny smileys: ;~[ :( :-( :~[ :-[') => Output: 'Funny smileys: ;~] :) :-) :~] :-]'
+
+Input: smile('The list of positive numbers is [1,2,3,4...]') => Output: 'The list of positive numbers is [1,2,3,4...]'
+
+Input: smile('(((-)(((-)))(-)))') => Output: '(((-)(((-)))(-)))'
+```
+
+#
+
+<br />
