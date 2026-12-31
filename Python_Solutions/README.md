@@ -13857,3 +13857,50 @@ Input: count_photos("..<>.>>.><>>.<<<.<>>.>.>>>>>..><<.>.>>..>.>>><><>.") => Out
 #
 
 <br />
+
+# Challenge 293 Frog jumping
+
+My solution -> *[293_frog_jumping](293_frog_jumping.py)*
+
+## **_Task condition:_**
+
+**Help the frog to find a way to freedom**
+
+You have an array of integers and have a frog at the first position:
+
+`[Frog, int, int, int, ..., int]`
+
+The integer itself may tell you the length and the direction of the jump:
+
+```
+For instance:
+ 2 = jump two indices to the right
+-3 = jump three indices to the left
+ 0 = stay at the same position
+```
+
+Your objective is to find how many jumps are needed to jump out of the array.
+
+Return `-1` if Frog can't jump out of the array.
+
+```
+Example:
+array = [1, 2, 1, 5]; 
+jumps = 3  (1 -> 2 -> 5 -> <jump out>)
+```
+
+_All tests for this task are randomly generated._
+
+### **_Examples_**
+
+```
+Input: solution([1, 2, 2, -1]) => Output: 4
+
+Input: solution([1, 2, 1, 5]) => Output: 3
+
+Input: solution([1, -1]) => Output: -1
+```
+
+#
+
+<br />
