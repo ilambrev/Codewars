@@ -14106,3 +14106,72 @@ Input: reverse_and_combine_text("sdfsdf wee sdffg 342234 ftt") => Output: "gffds
 #
 
 <br />
+
+# Challenge 298 Odd-heavy Array
+
+My solution -> *[298_odd_heavy_array](298_odd_heavy_array.py)*
+
+## **_Task condition:_**
+
+An array of integers is defined to be odd-heavy if it contains at least one odd element and every odd number in it is greater than any even number in it.
+
+Write a function that accepts an integer array and returns whether the array is odd-heavy.
+
+```
+Array [11, 4, 9, 2, 8] is odd-heavy,
+because its odd elements [11, 9] are greater than all the even elements [4, 2, 8]
+
+Array [11, 4, 9, 2, 3, 10] is not odd-heavy,
+because one of its even elements (10 from [4, 2, 10]) is greater than two of
+its odd elements (9 and 3 from [11, 9, 3])
+
+Array [] is not odd-heavy,
+because it does not contain any odd numbers
+
+Array [3] is odd-heavy,
+because it does not contain any even numbers.
+```
+
+### **_Examples_**
+
+```
+Input: is_odd_heavy([0, 2, 19, 4, 4]) => Output: True
+
+Input: is_odd_heavy([1, -2, -1, 2]) => Output: False
+
+Input: is_odd_heavy([-3, 2, 1, 3, -1, -2]) => Output: False
+
+Input: is_odd_heavy([3, 4, -2, -3, -2]) => Output: False
+
+Input: is_odd_heavy([-1, 1, -2, 2, -2, -2, -4, 4]) => Output: False
+
+Input: is_odd_heavy([-1, -2, 21]) => Output: True
+
+Input: is_odd_heavy([0, 0, 0, 0]) => Output: False
+
+Input: is_odd_heavy([0, -1, 1]) => Output: False
+
+Input: is_odd_heavy([0, 2, 3]) => Output: True
+
+Input: is_odd_heavy([0]) => Output: False
+
+Input: is_odd_heavy([]) => Output: False
+
+Input: is_odd_heavy([1]) => Output: True
+
+Input: is_odd_heavy([0, 1, 2, 3, 4, 0, -2, -1, -4, -3]) => Output: False
+
+Input: is_odd_heavy([1, -1, 3, -1]) => Output: True
+
+Input: is_odd_heavy([1, -1, 2, -2, 3, -3, 0]) => Output: False
+
+Input: is_odd_heavy([3]) => Output: True
+
+Input: is_odd_heavy([2, 4, 6]) => Output: False
+
+Input: is_odd_heavy([-2, -4, -6, -8, -11]) => Output: False
+```
+
+#
+
+<br />
